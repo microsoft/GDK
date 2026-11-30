@@ -37,6 +37,8 @@ The GDK contains the common tools, libraries, and documentation needed to build 
 
 • 🆕[Visual Studio Extension for GDK Development](#visual-studio-extension-for-gdk-development)
 
+• 🆕[XBOX PC Remote Debugger](#xbox-pc-remote-debugger)
+
 
 </br>
 
@@ -190,6 +192,33 @@ Thanks to the availability of the GDK through [vcpkg](https://github.com/microso
 
 
 •	Build and run—no additional configuration needed
+
+</br>
+
+### 🆕XBOX PC Remote Debugger
+
+[![MarketPlace Available](https://img.shields.io/badge/Marketplace-Available-blue?logo=visualstudiocode)](https://aka.ms/xboxpcremotedebugger) 
+
+The [XBOX PC Remote Debugger](https://aka.ms/xboxpcremotedebugger) extension is available on the Visual Studio Marketplace. It adds full F5 integration for deploying and debugging C++ game projects on remote Windows devices directly from Visual Studio 2022 and Visual Studio 2026.
+
+
+#### 🚀 Key Features
+•	One-step F5 – builds your project, incrementally deploys it to the remote device, launches the game and attaches the debugger
+
+•	MSBuild and CMake – supports both `.vcxproj` and CMake-based projects
+
+•	Secure connection – all debugging traffic between the development PC and the remote device is encrypted
+
+
+
+#### 🧭 Getting Started
+•	Install the extension from the [Visual Studio Marketplace](https://aka.ms/xboxpcremotedebugger)
+
+•	Provision and pair your development PC and remote device using the [XBOX PC Remote Tools](https://aka.ms/gameremotedevtools)
+
+•	Add the F5 integration to your MSBuild or CMake project, then press F5 to deploy and debug
+
+•	For more details, see [Debugging PC projects on remote Windows devices by using Visual Studio](https://aka.ms/xboxpcremotedebuggerdocs)
 
 ----
 
