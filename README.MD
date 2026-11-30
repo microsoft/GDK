@@ -218,7 +218,7 @@ The [XBOX PC Remote Debugger](https://aka.ms/xboxpcremotedebugger) extension is 
 
 •	Add the F5 integration to your MSBuild or CMake project, then press F5 to deploy and debug
 
-•	For more details, see [Debugging PC projects on remote Windows devices by using Visual Studio](https://learn.microsoft.com/gaming/gdk/docs/tools/tools-pc/visualstudio/gr-vs-debugging-with-visualstudio-remote-windows)
+•	For more details, see [Debugging PC projects on remote Windows devices by using Visual Studio](https://aka.ms/xboxpcremotedebuggerdocs)
 
 ----
 
